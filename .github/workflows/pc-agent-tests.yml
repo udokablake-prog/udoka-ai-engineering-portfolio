@@ -1,0 +1,26 @@
+name: PC Agent unit tests
+
+on:
+  push:
+    paths:
+      - "projects/pc-agent/**"
+      - ".github/workflows/pc-agent-tests.yml"
+  pull_request:
+    paths:
+      - "projects/pc-agent/**"
+      - ".github/workflows/pc-agent-tests.yml"
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        working-directory: projects/pc-agent
+        run: python -m unittest -v
+      - name: Compile source
+        working-directory: projects/pc-agent
+        run: python -m py_compile pc_agent.py test_pc_agent.py
