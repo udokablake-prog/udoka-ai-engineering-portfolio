@@ -1,5 +1,9 @@
 # Udoka Ifeanyi Ugwu | Software & AI Engineering Portfolio
 
+[![PC Agent tests](https://github.com/udokablake-prog/udoka-ai-engineering-portfolio/actions/workflows/pc-agent-tests.yml/badge.svg)](https://github.com/udokablake-prog/udoka-ai-engineering-portfolio/actions/workflows/pc-agent-tests.yml) [![Portfolio website](https://img.shields.io/badge/portfolio-live-brightgreen)](https://udokablake-prog.github.io/udoka-ai-engineering-portfolio/)
+
+**Live portfolio:** https://udokablake-prog.github.io/udoka-ai-engineering-portfolio/
+
 I build and iterate on Python software prototypes spanning Windows utilities, networking and local AI. My current interests are AI-native software development, practical LLM evaluation, developer tooling and permission-aware agentic systems.
 
 - **Base:** Port Harcourt, Nigeria
